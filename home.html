@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AquaTrack Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="hamburger" onclick="toggleMenu()">
+☰</div>
+<div id="sideMenu" class="side-menu">
+
+<a href="home.html"> Home</a>
+<a href="log.html"> Log Usage</a>
+<a href="report.html"> Reports</a>
+<a href="tips.html">tips</a>
+<a href="badges.html"> Badges</a>
+<a href="downloads.html">Downloads</a>
+<a href="profile.html"> Profile</a>
+<a href="#" onclick="logout()"> Logout</a>
+
+</div>
+
+<h1 class="title">💧 AQUA TRACK DASHBOARD</h1>
+
+<div class="dashboard">
+
+<h2>Welcome, <span id="userName"></span></h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Total Water Used</h3>
+<p id="total">0 L</p>
+</div>
+
+<div class="card">
+<h3>Remaining Water</h3>
+<p id="remaining">0 L</p>
+</div>
+
+<div class="card">
+<h3>Daily Limit</h3>
+<p>100 L</p>
+</div>
+
+<div class="card">
+<h3>Streak</h3>
+<p id="streak">0 Days</p>
+</div>
+
+</div>
+
+<div class="progress-section">
+
+<h3>Daily Usage Progress</h3>
+
+<div class="progress">
+<div id="progressBar"></div>
+</div>
+
+<p id="progressText">0% of daily limit used</p>
+
+</div>
+
+<div class="card tank-card">
+
+<h3>Water Tank Level</h3>
+
+<div class="tank">
+<div id="waterLevel">
+<div class="wave"></div>
+<div class="wave wave2"></div>
+</div>
+</div>
+
+<p id="tankText">0L remaining</p>
+
+</div>
+
+<div class="badge-section">
+
+<h3>Achievements</h3>
+<ul id="badgeList">
+<li>No badges yet</li>
+</ul>
+
+
+
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

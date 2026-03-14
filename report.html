@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Water Report</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="hamburger" onclick="toggleMenu()">☰</div>
+
+<div id="sideMenu" class="side-menu">
+
+<a href="home.html"> Home</a>
+<a href="log.html"> Log Usage</a>
+<a href="report.html"> Reports</a>
+<a href="tips.html">tips</a>
+<a href="badges.html"> Badges</a>
+<a href="downloads.html">Downloads</a>
+<a href="profile.html"> Profile</a>
+<a href="#" onclick="logout()"> Logout</a>
+
+</div>
+
+
+<div class="container">
+<h1 class="title">WATER USAGE REPORT</h1>
+
+<div class="report-container">
+
+<div class="report-card">
+<h2>Daily Water Usage</h2>
+<canvas id="dailyChart"></canvas>
+</div>
+
+<div class="report-card">
+<h2>Weekly Water Usage</h2>
+<canvas id="weeklyChart"></canvas>
+</div>
+
+<div class="report-card">
+<h2>Monthly Water Usage</h2>
+<canvas id="monthlyChart"></canvas>
+</div>
+<button onclick="downloadPDF()">Download Report (PDF)</button>
+</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

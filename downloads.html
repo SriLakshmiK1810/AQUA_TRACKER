@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Downloaded Reports</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+<div id="sideMenu" class="side-menu">
+
+<a href="home.html"> Home</a>
+<a href="log.html"> Log Usage</a>
+<a href="report.html"> Reports</a>
+<a href="tips.html">tips</a>
+<a href="badges.html"> Badges</a>
+<a href="downloads.html">Downloads</a>
+<a href="profile.html"> Profile</a>
+<a href="#" onclick="logout()"> Logout</a>
+
+</div>
+
+<h2 class="title">DOWNLOADED REPORTS</h2>
+
+<div class="downloads-container">
+
+<table class="download-table">
+
+<thead>
+<tr>
+<th>Report Name</th>
+<th>Date</th>
+<th>Download</th>
+</tr>
+</thead>
+
+<tbody id="downloadList">
+
+<tr>
+<td colspan="3">No reports downloaded yet</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

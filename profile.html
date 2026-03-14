@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Profile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="hamburger" onclick="toggleMenu()">☰</div>
+
+<div id="sideMenu" class="side-menu">
+<a href="home.html"> Home</a>
+<a href="log.html"> Log Usage</a>
+<a href="report.html"> Reports</a>
+<a href="tips.html">tips</a>
+<a href="badges.html"> Badges</a>
+<a href="downloads.html">Downloads</a>
+<a href="profile.html"> Profile</a>
+<a href="#" onclick="logout()"> Logout</a>
+</div>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Profile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 class="title">PROFILE</h1>
+
+<div class="profile-container">
+
+<div class="profile-left">
+
+<label>Name</label>
+<input id="name" disabled>
+
+<label>Contact</label>
+<input id="contact" disabled>
+
+<label>Email</label>
+<input id="email" disabled>
+
+<label>Address</label>
+<input id="address" disabled>
+
+<label>No of Family Members</label>
+<input id="family" disabled>
+
+<label>Tank Quantity</label>
+<input id="tankQuantity" disabled>
+
+<label>Refill Frequency</label>
+<input id="refill" disabled>
+
+<label>Tank Type</label>
+<input id="tankType" disabled>
+
+</div>
+
+
+<div class="profile-right">
+
+<img id="profilePic" src="default.png" class="profile-pic">
+
+<div class="photo-buttons">
+
+<label for="photoUpload" class="add-photo-btn">Add Photo</label>
+
+<input type="file" id="photoUpload" accept="image/*" onchange="uploadPhoto()">
+
+<button onclick="removePhoto()" class="remove-btn">Remove Photo</button>
+
+</div>
+
+</div>
+
+</div>
+
+<button class="logout-btn" onclick="logout()">Logout</button>
+<script src="script.js"></script>
+
+</body>
+</html>
