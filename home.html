@@ -66,12 +66,19 @@
 <div class="card tank-card">
 
 <h3>Water Tank Level</h3>
-
+<p id="warningMsg" style="color:red; font-weight:bold;"></p>
 <div class="tank">
 <div id="waterLevel">
 <div class="wave"></div>
 <div class="wave wave2"></div>
 </div>
+</div>
+  <!-- REFILL SECTION -->
+    <div class="refill-box">
+        <input type="number" id="refillAmount" placeholder="Litres">
+        <button onclick="refillTank()">Refill</button>
+    </div>
+
 </div>
 
 <p id="tankText">0L remaining</p>

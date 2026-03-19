@@ -183,10 +183,12 @@ remainingWater = 0;
 
 let percent = (remainingWater / tankCapacity) * 100;
 
+/* UPDATE TANK HEIGHT */
 if(document.getElementById("waterLevel")){
 document.getElementById("waterLevel").style.height = percent + "%";
 }
 
+/* TEXT DISPLAY */
 if(document.getElementById("tankText")){
 document.getElementById("tankText").innerText =
 remainingWater + "L remaining";
@@ -197,6 +199,67 @@ document.getElementById("remaining").innerText =
 remainingWater + " L";
 }
 
+/* 🔴 LOW WATER ALERT */
+let warning = document.getElementById("warningMsg");
+
+if(remainingWater < 250){
+
+// Change tank color to RED
+document.getElementById("waterLevel").style.background = "red";
+
+// Show warning message
+if(warning){
+warning.innerText = "⚠️ Low Water Level! Please refill tank";
+}
+
+// Optional popup (only once)
+if(!localStorage.getItem("alertShown")){
+alert("⚠️ Water level below 250L! Please refill tank.");
+localStorage.setItem("alertShown", "true");
+}
+
+}else{
+
+// Normal color
+document.getElementById("waterLevel").style.background = "#2c7fb8";
+
+// Remove warning
+if(warning){
+warning.innerText = "";
+}
+
+// Reset alert flag
+localStorage.removeItem("alertShown");
+}
+
+}
+function refillTank(){
+
+let refill = parseInt(document.getElementById("refillAmount").value);
+
+if(!refill || refill <= 0){
+alert("Enter valid refill amount");
+return;
+}
+
+let totalUsed = parseInt(localStorage.getItem("waterTotal")) || 0;
+
+/* reduce used water (refill effect) */
+totalUsed -= refill;
+
+if(totalUsed < 0){
+totalUsed = 0;
+}
+
+localStorage.setItem("waterTotal", totalUsed);
+
+/* update UI */
+updateTank();
+updateProgress();
+
+document.getElementById("refillAmount").value = "";
+
+alert("Tank refilled successfully!");
 }
 /* STREAK SYSTEM */
 
@@ -860,7 +923,9 @@ localStorage.getItem("refill") || "";
 if(window.location.pathname.includes("downloads.html")){
 loadDownloads();
 }
-
+function goToKnowMore(){
+    window.location.href = "knowmore.html";
+}
 /* LOAD FEATURES */
 
 updateProgress();

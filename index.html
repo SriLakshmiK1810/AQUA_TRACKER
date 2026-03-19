@@ -7,27 +7,59 @@
 
 <body>
 
-<video autoplay muted loop id="bgVideo">
-<source src="water-bg.mp4" type="video/mp4">
-</video>
+<body>
 
-<div class="centerBox">
+<div class="main-container">
 
-<img src="logo.png" class="logo">
+    <div class="left-section">
 
-<h1>AquaTrack</h1>
+    <h1 class="main-title">AQUA TRACKER</h1>
 
-<p>Track your daily water usage and save water for the future</p>
+    <img src="logo.png" class="logo">
 
-<a href="login.html">
-<button class="btn">Login</button>
-</a>
+    <p>Track your daily water usage and save water for the future</p>
 
-<a href="signup.html">
-<button class="btn">Sign Up</button>
-</a>
+    <div class="btn-group">
+    <a href="login.html" class="btn">Login</a>
+    <a href="signup.html" class="btn">Sign Up</a>
+</div>
 
 </div>
 
+   <!-- RIGHT SIDE -->
+<div class="right-section">
+
+    <img src="drop.png" class="water-img">
+
+    <p class="tagline">
+        Track your consumption, analyze patterns, and get smart tips to reduce water waste effortlessly.
+    </p>
+
+    <a href="knowmore.html" class="know-btn" style="text-decoration: none;">Know More</a>
+    <a href="#contact" class="contact-floating">💬 Contact</a>
+</div>
+
+</div>
+<div id="contact" class="contact-section">
+
+    <h2>Contact Us</h2>
+
+    <div class="contact-box">
+
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <input type="tel" placeholder="Contact Number" required>
+
+        <textarea placeholder="Reason / Message" rows="4" required></textarea>
+
+        <button class="send-btn">Send Message</button>
+<p style="font-size:12px; color:gray;">We will get back to you within 24 hours</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
